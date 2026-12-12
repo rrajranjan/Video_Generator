@@ -68,4 +68,4 @@ Change `MUSIC_VOLUME` in `src/StoryVideo.tsx` (0 turns it off), regenerate with 
 
 - Rendering is slow (about 40 minutes for 5 minutes of video) because every frame goes through a displacement filter.
 - Remotion is free for individuals and teams of up to 3; larger companies need a [Remotion licence](https://www.remotion.pro).
-- Check the terms of the TTS service you use. No licence file is included yet: add the one you want before publishing.
+- This project is MIT licensed (see `LICENSE`); Remotion, fonts and any TTS voice you use have their own terms.
