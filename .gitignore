@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.local
+out
+# generated voice-over (run npm run audio)
+public/audio2
